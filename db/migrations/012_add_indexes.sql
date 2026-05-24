@@ -1,0 +1,10 @@
+-- Enhancement 011: Database indexes for query performance
+CREATE INDEX IF NOT EXISTS idx_stakeholders_org_level ON stakeholders(org_level);
+CREATE INDEX IF NOT EXISTS idx_stakeholders_department ON stakeholders(department);
+CREATE INDEX IF NOT EXISTS idx_stakeholders_is_active ON stakeholders(is_active);
+CREATE INDEX IF NOT EXISTS idx_assignments_auditor ON assignments(auditor_id);
+CREATE INDEX IF NOT EXISTS idx_assignments_stakeholder ON assignments(stakeholder_id);
+CREATE INDEX IF NOT EXISTS idx_interactions_stakeholder ON interactions(stakeholder_id);
+CREATE INDEX IF NOT EXISTS idx_interactions_occurred_at ON interactions(occurred_at);
+CREATE INDEX IF NOT EXISTS idx_stakeholder_tags_stakeholder ON stakeholder_tags(stakeholder_id);
+CREATE INDEX IF NOT EXISTS idx_stakeholder_tags_tag ON stakeholder_tags(tag_id);
